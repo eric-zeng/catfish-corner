@@ -10415,6 +10415,15 @@
   {
     "username": "ghuggles",
     "user_id": "155904795503230977",
+    "date": "2026-12-02T18:47:32.844Z",
+    "day_number": 891,
+    "score": 7.0,
+    "total": 10,
+    "guesses": "[1,1,0,1,1,1,0,1,1,0]"
+  },
+  {
+    "username": "ghuggles",
+    "user_id": "155904795503230977",
     "date": "2026-12-02T18:39:47.764Z",
     "day_number": 892,
     "score": 8.0,
